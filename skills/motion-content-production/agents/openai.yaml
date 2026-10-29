@@ -1,0 +1,4 @@
+interface:
+  display_name: "动效内容制作"
+  short_description: "从动效参考生成知识库文章、竖屏短视频、旁白和统一风格封面"
+  default_prompt: "使用 $motion-content-production，根据我提供的动效制作本地知识库文章、30–40 秒短视频、旁白文案和小红书封面。"
