@@ -11,3 +11,6 @@ output/
 out/
 dist/
 preview-dist/
+*.local/
+local-assets/
+skills/motion-content-production/assets/
